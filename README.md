@@ -10,7 +10,7 @@
 **[Download the latest release](https://github.com/iamshoaibktk/prestashop-cartrecovery/releases/latest)**
 
 ## Compatibility
-- PrestaShop 8.0 to 9.x (tested on 8.2.9 and 9.2.1)
+- PrestaShop 8.0 to 9.x (tested on 8.2.9, 9.2.1 and 9.2.2)
 - PHP 7.2.5 or newer
 
 ## Features
